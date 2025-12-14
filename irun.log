@@ -1,0 +1,13 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Dec 08, 2025 at 17:10:46 IST
+irun
+	-access rwc
+	rca_rd.v
+	tb1_rca_rd.v
+	-coverage all
+	-covdut rca_rd
+Loading snapshot worklib.tb1_rca_rd:v .................... Done
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> run
+ncsim: *F,C58EXS: Coverage database file already exists in the test output directory './cov_work/scope/test', and will not be overwritten. Specify a different name for the test output directory or use the '-covoverwrite' option to overwrite the existing test output directory, and rerun the simulation.
+TOOL:	irun(64)	15.20-s086: Exiting on Dec 08, 2025 at 17:10:46 IST  (total: 00:00:00)
